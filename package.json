@@ -22,6 +22,6 @@
   "author": "Thomas Lanteigne",
   "license": "ISC",
   "dependencies": {
-    "rimraf": "^2.6.2"
+    "rimraf": "^6.1.3"
   }
 }
